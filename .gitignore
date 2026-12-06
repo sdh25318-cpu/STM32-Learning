@@ -53,3 +53,11 @@ dkms.conf
 
 # debug information files
 *.dwo
+# Keil MDK-ARM
+Objects/
+Listings/
+*.axf
+*.crf
+*.lst
+*.uvguix.*
+*.bak*
